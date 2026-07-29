@@ -1,6 +1,6 @@
 {
   "name": "usebogi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Install Bogi in Claude Code, Codex, and Cursor.",
   "type": "module",
   "bin": {

@@ -229,10 +229,6 @@ function installCodex(runner: CommandRunner, log: (message: string) => void): vo
     }),
     'Could not add Bogi to Codex'
   );
-  ensureCommand(
-    runner('codex', ['mcp', 'login', 'bogi'], { interactive: true }),
-    'Codex sign-in failed'
-  );
   log('✓ Codex connected');
 }
 
