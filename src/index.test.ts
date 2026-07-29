@@ -217,6 +217,6 @@ describe('bogi install CLI', () => {
 
     expect(runCli(['--help'], harness)).toBe(0);
     expect(harness.invocations).toHaveLength(0);
-    expect(harness.logs.join('\n')).toContain('bogi install --all');
+    expect(harness.logs.join('\n')).toContain('usebogi install --all');
   });
 });

@@ -1,10 +1,10 @@
 {
-  "name": "bogi",
+  "name": "usebogi",
   "version": "0.1.0",
   "description": "Install Bogi in Claude Code, Codex, and Cursor.",
   "type": "module",
   "bin": {
-    "bogi": "./dist/cli.mjs"
+    "usebogi": "dist/cli.mjs"
   },
   "files": [
     "dist",
