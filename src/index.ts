@@ -44,11 +44,11 @@ class InstallError extends Error {}
 const HELP = `Connect Bogi to your AI clients.
 
 Usage:
-  bogi
-  bogi install --all
-  bogi install --claude
-  bogi install --codex
-  bogi install --cursor
+  usebogi
+  usebogi install --all
+  usebogi install --claude
+  usebogi install --codex
+  usebogi install --cursor
 
 Options:
   --all       Install for every detected client
