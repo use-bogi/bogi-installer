@@ -1,0 +1,42 @@
+{
+  "name": "bogi",
+  "version": "0.1.0",
+  "description": "Install Bogi in Claude Code, Codex, and Cursor.",
+  "type": "module",
+  "bin": {
+    "bogi": "./dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsdown src/cli.ts --target node20",
+    "type-check": "tsc --noEmit",
+    "test": "vitest --run src",
+    "prepublishOnly": "npm test && npm run type-check && npm run build",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/use-bogi/bogi-installer.git"
+  },
+  "homepage": "https://usebogi.com/mcp",
+  "bugs": {
+    "url": "https://github.com/use-bogi/bogi-installer/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "tsdown": "^0.20.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
