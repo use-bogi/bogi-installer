@@ -79,11 +79,6 @@ describe('bogi install CLI', () => {
       options: { interactive: true },
     });
     expect(harness.invocations).toContainEqual({
-      command: 'codex',
-      args: ['mcp', 'login', 'bogi'],
-      options: { interactive: true },
-    });
-    expect(harness.invocations).toContainEqual({
       command: 'cursor',
       args: [
         '--add-mcp',
@@ -109,7 +104,6 @@ describe('bogi install CLI', () => {
       'codex --version',
       'codex mcp get bogi --json',
       `codex mcp add bogi --url ${BOGI_MCP_ENDPOINT}`,
-      'codex mcp login bogi',
     ]);
   });
 
