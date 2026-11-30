@@ -1,7 +1,18 @@
 {
   "name": "usebogi",
-  "version": "0.1.1",
-  "description": "Install Bogi in Claude Code, Codex, and Cursor.",
+  "version": "0.1.2",
+  "description": "Bogi MCP: make on-brand Meta ads from Claude, Codex or Cursor. Installs the hosted server.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "codex",
+    "cursor",
+    "meta-ads",
+    "facebook-ads",
+    "ad-creative"
+  ],
   "type": "module",
   "bin": {
     "usebogi": "dist/cli.mjs"
